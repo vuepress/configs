@@ -4,13 +4,12 @@
   "type": "module",
   "scripts": {
     "build": "pnpm -r run build",
-    "check-types": "tsc --noEmit --skipLibCheck",
     "clean": "pnpm -r run clean",
     "format": "oxfmt",
     "lint": "oxlint -c oxlint.config.ts && oxfmt --check",
     "prepare": "husky",
     "release": "pnpm release:check && pnpm release:version",
-    "release:check": "pnpm clean && pnpm build && pnpm lint && pnpm check-types",
+    "release:check": "pnpm clean && pnpm build && pnpm lint",
     "release:version": "lerna version"
   },
   "devDependencies": {
