@@ -27,8 +27,8 @@
     "lint-staged": "catalog:dev",
     "oxfmt": "catalog:oxfmt",
     "oxlint": "catalog:oxlint",
-    "oxlint-tsgolint": "catalog:oxlint",
     "rimraf": "catalog:dev",
+    "tsrs": "catalog:oxlint",
     "typescript": "catalog:dev"
   },
   "lint-staged": {
@@ -41,11 +41,11 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.18.0"
+      "version": "12.26.0"
     },
     "runtime": {
       "name": "node",
-      "version": "26.13.0"
+      "version": "26.14.0"
     }
   }
 }
